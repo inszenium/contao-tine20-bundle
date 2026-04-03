@@ -1,0 +1,30 @@
+{
+    "name": "inszenium/contao-tine20-bundle",
+    "type": "contao-bundle",
+    "description": "Tine 2.0 CRM-Integration für Contao – Leads via Notification Center",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "inszenium GmbH",
+            "email": "support@inszenium.de"
+        },
+        {
+            "name": "Kirsten Roschanski",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "contao/core-bundle": "^5.0",
+        "terminal42/notification_center": "^2.6",
+        "symfony/http-client": "^6.4 || ^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Inszenium\\ContaoTine20Bundle\\": "src/"
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "Inszenium\\ContaoTine20Bundle\\ContaoManager\\Plugin"
+    }
+}
